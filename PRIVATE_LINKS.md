@@ -1,9 +1,9 @@
 # Private PR links (Upscale colleagues)
 
-Clickable links into private `upscale-ai-network/*` PRs. Requires an Upscale
-GitHub account; otherwise these URLs 404.
+Full titles and clickable links into private Upscale repos. Requires an
+Upscale GitHub account.
 
-For a public-facing narrative without links, use [JOURNAL.md](./JOURNAL.md).
+Public (generalized) journal: [JOURNAL.md](./JOURNAL.md).
 
 Total: **58** links
 
@@ -24,10 +24,10 @@ Total: **58** links
 - 2026-11-24 · `SkyOS#3342` · [Install the show asic buffer digest host helper](https://github.com/upscale-ai-network/SkyOS/pull/3342)
 - 2026-11-24 · `ucli#3110` · [Add show asic buffer digest](https://github.com/upscale-ai-network/ucli/pull/3110)
 - 2026-11-24 · `SkyOS#3243` · [syncd: defer ARN, stop ars-arn-daemon ERR syslogs](https://github.com/upscale-ai-network/SkyOS/pull/3243)
-- 2026-11-24 · `ucli#3030` · [Clear hardware counter interval via YANG default SET](https://github.com/upscale-ai-network/ucli/pull/3030)
+- 2026-11-24 · `ucli#3030` · [[UPSW-15415] Clear hardware counter interval via YANG default SET](https://github.com/upscale-ai-network/ucli/pull/3030)
 - 2026-11-24 · `ucli#3134` · [restore platform default hash seed on no ecmp hash seed](https://github.com/upscale-ai-network/ucli/pull/3134)
 - 2026-11-19 · `ucli#3131` · [hide PG byte columns the ASIC does not export](https://github.com/upscale-ai-network/ucli/pull/3131)
-- 2026-11-19 · `SkyOS#3229` · [yang(flex_counter): POLL_INTERVAL defaults matching orchagent](https://github.com/upscale-ai-network/SkyOS/pull/3229)
+- 2026-11-19 · `SkyOS#3229` · [[UPSW-15415] yang(flex_counter): POLL_INTERVAL defaults matching orchagent](https://github.com/upscale-ai-network/SkyOS/pull/3229)
 - 2026-11-19 · `SkyOS#2857` · [Change default port MTU from 9100 to 9216](https://github.com/upscale-ai-network/SkyOS/pull/2857)
 - 2026-11-18 · `usystest#1255` · [Skip ARN tests while ARN is deferred](https://github.com/upscale-ai-network/usystest/pull/1255)
 - 2026-11-18 · `ucli#3111` · [Include live QoS map tables in show roce status Managed Tables](https://github.com/upscale-ai-network/ucli/pull/3111)
@@ -75,5 +75,5 @@ Total: **58** links
 - 2026-09-28 · `ucli#2198` · [[NBI][W3] CoPP group/trap via Translib write engine (UPSW-9092)](https://github.com/upscale-ai-network/ucli/pull/2198)
 - 2026-09-26 · `ucli#2182` · [Reject queue WRED binds to missing or incomplete profiles](https://github.com/upscale-ai-network/ucli/pull/2182)
 - 2026-09-26 · `ucli#2194` · [read queue user watermarks from USER_WATERMARKS](https://github.com/upscale-ai-network/ucli/pull/2194)
-- 2026-09-22 · `ucli#2147` · [feat(ucli): queue counters commas and rates](https://github.com/upscale-ai-network/ucli/pull/2147)
+- 2026-09-22 · `ucli#2147` · [[UPSW-11214] feat(ucli): queue counters commas and rates](https://github.com/upscale-ai-network/ucli/pull/2147)
 

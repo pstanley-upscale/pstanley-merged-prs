@@ -1,57 +1,57 @@
 # Engineering journal — Philly Stanley (`pstanley-upscale`)
 
-A public log of software I shipped while building **network OS / switch CLI**
-software at Upscale (SONiC-based SkyOS, Spectrum-class hardware).
+A public log of software I shipped while building **operator-facing switch CLI**
+and related networking software at Upscale.
 
-Most of the underlying GitHub repos are private.
+Most of the underlying GitHub repos are private. Public pages here stay
+high-level on purpose; colleagues with Upscale access can use
+[PRIVATE_LINKS.md](./PRIVATE_LINKS.md) for the real PRs.
 
 | | |
 |---|---|
 | GitHub | [@pstanley-upscale](https://github.com/pstanley-upscale) |
 | Merged PRs (authored) | **58** |
 | Window covered | **2026-09 → 2026-12** (and growing) |
-| Primary stack | Rust (`uclid` handlers), Python CLI scripts, SONiC / Redis CONFIG+STATE DB, YANG/CVL, KLISH command tree, lab verification on Vega/Spectrum-4 |
+| Focus | Network OS CLI, config correctness, QoS / RoCE-adjacent features, lab-proven fixes |
 
 ## What I work on
 
-I ship operator-facing CLI and the plumbing underneath it: correctness of
-config writes, truthful `show` output, QoS / RoCE / adaptive-routing behavior
-on real ASICs, and the validation path (Translib / CVL / gNMI) so bad config
-fails closed instead of silently lying.
+I work on the CLI operators use to configure and inspect switches, plus the
+plumbing that keeps those commands honest: config that writes safely, `show`
+output that matches device state, and tests that catch regressions before merge.
 
-Typical loop: reproduce on a DUT → fix Rust and/or Python → unit + gate tests →
-hotpatch / lab proof → merge.
+Typical loop: reproduce on hardware → fix → automated tests → lab check → merge.
 
-## Themes (by PR title clustering)
+## Themes
 
-| Theme | Approx. share of merges | Examples of problems solved |
-|---|---:|---|
-| QoS, buffers, WRED/ECN, watermarks | high | Wrong clear/load messaging, watermark clears that no-op’d, buffer/headroom display aligned with orchagent |
-| CLI / industry UX | high | Port aliases in operator messages, help text, show/config parity |
-| Interfaces / ports | medium | Breakout, FEC/MTU-adjacent CLI, interface-facing QoS |
-| Write path / YANG / Translib | medium | Route RoCE override targets through validated writes instead of raw Redis |
-| Adaptive routing (ARS/ARN) / ECMP | medium | Load-balance / ARS CLI and show consistency with feature gates |
-| RoCE | medium | Template/PFC persistence, override bookkeeping vs modeled tables |
-| Platform / system / tests | ongoing | Forwarding-mode show vs STATE_DB contract, system tests, image tooling |
+| Theme | Approx. share |
+|---|---:|
+| QoS, buffers, watermarks | high |
+| CLI / operator UX | high |
+| Interfaces / ports | medium |
+| Safe config writes / models | medium |
+| Adaptive routing / ECMP | medium |
+| RoCE / PFC | medium |
+| Platform / system tests | ongoing |
 
-Exact per-PR listing: [JOURNAL.md](./JOURNAL.md) (chronological) and
-[MERGED_PRS.md](./MERGED_PRS.md) (by repository).
+Exact per-PR listing (generalized): [JOURNAL.md](./JOURNAL.md) (chronological)
+and [MERGED_PRS.md](./MERGED_PRS.md) (by area).
 Upscale colleagues: [PRIVATE_LINKS.md](./PRIVATE_LINKS.md) has the real PR URLs.
 
-## Repositories touched
+## Areas touched
 
-| Repository | Role in the stack | Merged PRs |
-|---|---|---:|
-| `ucli` | Industry CLI (KLISH + Rust `uclid` + Python scripts) | 40 |
-| `SkyOS` | Build / packaging / platform integration | 6 |
-| `usystest` | System / QoS lab tests | 5 |
-| `sonic-mgmt-common` | Management / YANG-adjacent shared code | 3 |
-| `sonic-swss` | Orchagent / switch state service | 2 |
-| Other (mgmt, load-balancing) | Supporting | 2 |
+| Area | Merged PRs |
+|---|---:|
+| Switch CLI | 40 |
+| Network OS / platform | 6 |
+| System tests | 5 |
+| Mgmt / models | 3 |
+| Switch state services | 2 |
+| Other supporting | 2 |
 
 ## Data & refresh
 
-Machine-readable export of the same set:
+Machine-readable export (same high-level themes as the journal):
 
 - [data/merged_prs.json](./data/merged_prs.json)
 - [data/merged_prs.csv](./data/merged_prs.csv)
