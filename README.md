@@ -18,17 +18,20 @@ output that matches device state, and tests that catch regressions before merge.
 
 Typical loop: reproduce on hardware → fix → automated tests → lab check → merge.
 
-## Themes
+## Where the work landed
 
-| Theme | Approx. share |
-|---|---:|
-| QoS, buffers, watermarks | high |
-| CLI / operator UX | high |
-| Interfaces / ports | medium |
-| Safe config writes / models | medium |
-| Adaptive routing / ECMP | medium |
-| RoCE / PFC | medium |
-| Platform / system tests | ongoing |
+**Most of it**
+- **Traffic management** — queues, buffers, watermarks, and the show/clear paths operators rely on when something looks wrong
+- **CLI that feels finished** — clearer messages, better help, names operators actually use, commands that round-trip through running-config
+
+**Also a lot of**
+- **Ports & interfaces** — cable length, MTU, and interface-facing QoS so the box and the CLI agree
+- **Safe writes** — config changes that validate before they stick, instead of silent or partial applies
+- **Smarter multipath** — adaptive / ECMP load-balance enablement, defaults, and show consistency
+- **Lossless / RDMA-adjacent** — RoCE status, PFC persistence, and warnings scoped to what the box actually manages
+
+**And keeping it honest**
+- **Lab & platform** — system tests and packaging so fixes stay fixed on real hardware
 
 ## Areas touched
 
