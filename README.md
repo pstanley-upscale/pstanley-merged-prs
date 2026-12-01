@@ -3,9 +3,7 @@
 A public log of software I shipped while building **network OS / switch CLI**
 software at Upscale (SONiC-based SkyOS, Spectrum-class hardware).
 
-Most of the underlying GitHub repos are private. This site is meant to stand
-alone: titles and themes describe the work even when PR links are not
-clickable without Upscale access.
+Most of the underlying GitHub repos are private.
 
 | | |
 |---|---|
