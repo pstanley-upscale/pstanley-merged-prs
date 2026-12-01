@@ -1,0 +1,584 @@
+{
+  "author": "pstanley-upscale",
+  "generated_at": "2026-12-01T22:25:04.901033+00:00",
+  "total_merged": 58,
+  "pull_requests": [
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3336,
+      "title": "[UPSW-16225] fix(roce): route override target writes through Translib",
+      "merged_at": "2026-12-01T20:52:13Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3336",
+      "tickets": [
+        "UPSW-16225"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/usystest",
+      "number": 1406,
+      "title": "[UPSW-16392] tests/qos: ECN Phase 2 assert no drops via WredDrp",
+      "merged_at": "2026-12-01T19:53:06Z",
+      "url": "https://github.com/upscale-ai-network/usystest/pull/1406",
+      "tickets": [
+        "UPSW-16392"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3334,
+      "title": "[UPSW-16284] qos clear/load messages use industry port aliases",
+      "merged_at": "2026-11-30T23:57:30Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3334",
+      "tickets": [
+        "UPSW-16284"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3335,
+      "title": "[UPSW-16276] clear queue watermark (all ports) actually clears",
+      "merged_at": "2026-11-30T23:53:45Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3335",
+      "tickets": [
+        "UPSW-16276"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3332,
+      "title": "[UPSW-16394] Include max cable length in help string",
+      "merged_at": "2026-11-30T23:53:09Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3332",
+      "tickets": [
+        "UPSW-16394"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3287,
+      "title": "[UPSW-15681] fix(roce): persist template pfc disable as YANG-modeled empty pfc_enable",
+      "merged_at": "2026-11-27T16:59:00Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3287",
+      "tickets": [
+        "UPSW-15681"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/SkyOS",
+      "number": 3312,
+      "title": "[UPSW-14231] docker-syncd-mlnx: per-port SDK buffer dump scripts",
+      "merged_at": "2026-11-26T02:17:10Z",
+      "url": "https://github.com/upscale-ai-network/SkyOS/pull/3312",
+      "tickets": [
+        "UPSW-14231"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3289,
+      "title": "[UPSW-16208] fix(scheduler): stop inventing cir=pir on pir-only writes",
+      "merged_at": "2026-11-25T18:47:09Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3289",
+      "tickets": [
+        "UPSW-16208"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3132,
+      "title": "[UPSW-14231] show hardware sdk buffer pools|statistics: require port <iface>",
+      "merged_at": "2026-11-25T14:05:30Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3132",
+      "tickets": [
+        "UPSW-14231"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/SkyOS",
+      "number": 3342,
+      "title": "[UPSW-15293] Install the show asic buffer digest host helper",
+      "merged_at": "2026-11-24T22:25:36Z",
+      "url": "https://github.com/upscale-ai-network/SkyOS/pull/3342",
+      "tickets": [
+        "UPSW-15293"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3110,
+      "title": "[UPSW-15293] Add show asic buffer digest",
+      "merged_at": "2026-11-24T22:13:01Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3110",
+      "tickets": [
+        "UPSW-15293"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/SkyOS",
+      "number": 3243,
+      "title": "[UPSW-15492] syncd: defer ARN, stop ars-arn-daemon ERR syslogs",
+      "merged_at": "2026-11-24T21:46:27Z",
+      "url": "https://github.com/upscale-ai-network/SkyOS/pull/3243",
+      "tickets": [
+        "UPSW-15492"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3030,
+      "title": "[UPSW-14160][UPSW-15415] Clear hardware counter interval via YANG default SET",
+      "merged_at": "2026-11-24T01:07:53Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3030",
+      "tickets": [
+        "UPSW-14160",
+        "UPSW-15415"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3134,
+      "title": "[UPSW-15607] fix(ecmp): restore platform default hash seed on no ecmp hash seed",
+      "merged_at": "2026-11-24T00:09:09Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3134",
+      "tickets": [
+        "UPSW-15607"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3131,
+      "title": "[UPSW-14679] fix(qos): hide PG byte columns the ASIC does not export",
+      "merged_at": "2026-11-19T19:48:17Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3131",
+      "tickets": [
+        "UPSW-14679"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/SkyOS",
+      "number": 3229,
+      "title": "[UPSW-14160][UPSW-15415] yang(flex_counter): POLL_INTERVAL defaults matching orchagent",
+      "merged_at": "2026-11-19T19:42:05Z",
+      "url": "https://github.com/upscale-ai-network/SkyOS/pull/3229",
+      "tickets": [
+        "UPSW-14160",
+        "UPSW-15415"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/SkyOS",
+      "number": 2857,
+      "title": "[UPSW-13368] Change default port MTU from 9100 to 9216",
+      "merged_at": "2026-11-19T00:48:59Z",
+      "url": "https://github.com/upscale-ai-network/SkyOS/pull/2857",
+      "tickets": [
+        "UPSW-13368"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/usystest",
+      "number": 1255,
+      "title": "[UPSW-15492] Skip ARN tests while ARN is deferred",
+      "merged_at": "2026-11-18T23:38:30Z",
+      "url": "https://github.com/upscale-ai-network/usystest/pull/1255",
+      "tickets": [
+        "UPSW-15492"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3111,
+      "title": "[UPSW-15679] Include live QoS map tables in show roce status Managed Tables",
+      "merged_at": "2026-11-18T23:11:13Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3111",
+      "tickets": [
+        "UPSW-15679"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/sonic-swss",
+      "number": 304,
+      "title": "[UPSW-13368] Change default dataplane MTU from 9100 to 9216",
+      "merged_at": "2026-11-17T22:18:56Z",
+      "url": "https://github.com/upscale-ai-network/sonic-swss/pull/304",
+      "tickets": [
+        "UPSW-13368"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3085,
+      "title": "[UPSW-15619] Lower cable-length max from 10000m to 1000m",
+      "merged_at": "2026-11-17T02:39:23Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3085",
+      "tickets": [
+        "UPSW-15619"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3013,
+      "title": "[UPSW-14886] Restore platform/interface cable-length CLI round-trip",
+      "merged_at": "2026-11-16T22:00:27Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3013",
+      "tickets": [
+        "UPSW-14886"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/SkyOS",
+      "number": 3127,
+      "title": "[UPSW-14823] yang(qos): align TC/queue ranges with uCLI (0..7)",
+      "merged_at": "2026-11-13T03:42:43Z",
+      "url": "https://github.com/upscale-ai-network/SkyOS/pull/3127",
+      "tickets": [
+        "UPSW-14823"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 3007,
+      "title": "[UPSW-14772] Show switchport commands in interface help",
+      "merged_at": "2026-11-12T20:15:42Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/3007",
+      "tickets": [
+        "UPSW-14772"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2874,
+      "title": "UPSW-13853: fix qos shape/police partial writes and CLI exit status",
+      "merged_at": "2026-11-12T01:44:04Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2874",
+      "tickets": [
+        "UPSW-13853"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/sonic-mgmt-common",
+      "number": 334,
+      "title": "[UPSW-13449] fix(qos): YANG RPC clear-queue-watermark (Spectrum uni/multi)",
+      "merged_at": "2026-11-12T00:18:39Z",
+      "url": "https://github.com/upscale-ai-network/sonic-mgmt-common/pull/334",
+      "tickets": [
+        "UPSW-13449"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2998,
+      "title": "[UPSW-14658] fix(qos): scope if-range qos load/clear to member ports",
+      "merged_at": "2026-11-11T19:51:57Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2998",
+      "tickets": [
+        "UPSW-14658"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2873,
+      "title": "[UPSW-13523] Reject out-of-range platform scheduler weights",
+      "merged_at": "2026-11-11T02:12:25Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2873",
+      "tickets": [
+        "UPSW-13523"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2646,
+      "title": "[UPSW-13336] Clarify show roce status when Applied Mode is not populated",
+      "merged_at": "2026-11-10T12:04:21Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2646",
+      "tickets": [
+        "UPSW-13336"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2670,
+      "title": "[UPSW-13368] Change default dataplane MTU from 9100 to 9216",
+      "merged_at": "2026-11-10T00:52:21Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2670",
+      "tickets": [
+        "UPSW-13368"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2872,
+      "title": "[UPSW-14199] fix(roce): show scheduler and buffer profile from queue/PG config",
+      "merged_at": "2026-11-09T23:19:10Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2872",
+      "tickets": [
+        "UPSW-14199"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2618,
+      "title": "[UPSW-13339] Scope show roce status MTU warnings to managed ports",
+      "merged_at": "2026-11-09T21:31:50Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2618",
+      "tickets": [
+        "UPSW-13339"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/sonic-swss",
+      "number": 318,
+      "title": "[UPSW-13337] feat(qos): compute live queue transmit rates like interface rates",
+      "merged_at": "2026-11-06T19:29:56Z",
+      "url": "https://github.com/upscale-ai-network/sonic-swss/pull/318",
+      "tickets": [
+        "UPSW-13337"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2732,
+      "title": "[UPSW-13781] fix: check DEVICE_METADATA ecmp_type mirror writes on NBI branch",
+      "merged_at": "2026-11-05T23:30:36Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2732",
+      "tickets": [
+        "UPSW-13781"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/sonic-mgmt-common",
+      "number": 303,
+      "title": "[UPSW-13382] fix(cvl): reject incomplete WRED_PROFILE binds on QUEUE.wred_profile",
+      "merged_at": "2026-11-04T13:11:04Z",
+      "url": "https://github.com/upscale-ai-network/sonic-mgmt-common/pull/303",
+      "tickets": [
+        "UPSW-13382"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/sonic-mgmt-common",
+      "number": 304,
+      "title": "[UPSW-13378] fix(cvl): require explicit wred_<color>_enable with color thresholds",
+      "merged_at": "2026-11-04T12:58:24Z",
+      "url": "https://github.com/upscale-ai-network/sonic-mgmt-common/pull/304",
+      "tickets": [
+        "UPSW-13378"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2671,
+      "title": "UPSW-4800: require spaced Ethernet <id> on buffer show filters",
+      "merged_at": "2026-10-30T23:27:29Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2671",
+      "tickets": [
+        "UPSW-4800"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2705,
+      "title": "[UPSW-13111] fix(ecmp): return JSON error when CONFIG_DB is unreachable",
+      "merged_at": "2026-10-30T23:08:22Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2705",
+      "tickets": [
+        "UPSW-13111"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2599,
+      "title": "[UPSW-13020] add CLI for buffer port-*-profile-list",
+      "merged_at": "2026-10-30T23:03:31Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2599",
+      "tickets": [
+        "UPSW-13020"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/usystest",
+      "number": 820,
+      "title": "test(t1-26): TB15 dual-faceplate ARS pin+spray hash collision (UPSW-13153)",
+      "merged_at": "2026-10-26T23:30:45Z",
+      "url": "https://github.com/upscale-ai-network/usystest/pull/820",
+      "tickets": [
+        "UPSW-13153"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2600,
+      "title": "[UPSW-13305] Add load-balance adaptive enable/disable force",
+      "merged_at": "2026-10-24T01:05:16Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2600",
+      "tickets": [
+        "UPSW-13305"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/caspian-sonic-mgmt",
+      "number": 519,
+      "title": "UPSW-13231: Skip IP-IP DSCP mapping when IPINIP decap is unavailable",
+      "merged_at": "2026-10-24T00:15:19Z",
+      "url": "https://github.com/upscale-ai-network/caspian-sonic-mgmt/pull/519",
+      "tickets": [
+        "UPSW-13231"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2384,
+      "title": "[UPSW-12191] fix(qos): label the ETS share column Weight",
+      "merged_at": "2026-10-23T22:08:23Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2384",
+      "tickets": [
+        "UPSW-12191"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2347,
+      "title": "[UPSW-11984] add clear priority-group counters",
+      "merged_at": "2026-10-23T21:51:35Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2347",
+      "tickets": [
+        "UPSW-11984"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2531,
+      "title": "[UPSW-11976] fix(qos): include per-queue table in all-interfaces JSON",
+      "merged_at": "2026-10-23T21:50:59Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2531",
+      "tickets": [
+        "UPSW-11976"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2530,
+      "title": "feat(qos): in-place WRED profile color field edits",
+      "merged_at": "2026-10-23T21:50:59Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2530",
+      "tickets": []
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2532,
+      "title": "[UPSW-13028] Close route-map running-config stanzas with exit for paste-back",
+      "merged_at": "2026-10-23T05:33:02Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2532",
+      "tickets": [
+        "UPSW-13028"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/mellanox-load-balancing",
+      "number": 9,
+      "title": "UPSW-11824: Discover egress data pools in verify_egress_buffer SDK probe",
+      "merged_at": "2026-10-20T21:21:20Z",
+      "url": "https://github.com/upscale-ai-network/mellanox-load-balancing/pull/9",
+      "tickets": [
+        "UPSW-11824"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2279,
+      "title": "[UPSW-11440] feat(qos): add WRED color enable toggle on existing profiles",
+      "merged_at": "2026-10-20T01:15:33Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2279",
+      "tickets": [
+        "UPSW-11440"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/usystest",
+      "number": 868,
+      "title": "Remove day0 PIN_OFF ACL that sprays AR=0 RoCEv2",
+      "merged_at": "2026-10-20T00:46:02Z",
+      "url": "https://github.com/upscale-ai-network/usystest/pull/868",
+      "tickets": []
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2278,
+      "title": "[UPSW-11337] fix(qos): require explicit enable on WRED color create",
+      "merged_at": "2026-10-19T22:42:54Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2278",
+      "tickets": [
+        "UPSW-11337"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2500,
+      "title": "[UPSW-11685] Show the WRED profile commands in help",
+      "merged_at": "2026-10-18T11:32:52Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2500",
+      "tickets": [
+        "UPSW-11685"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2476,
+      "title": "[UPSW-11685] Write a WRED profile in one shot",
+      "merged_at": "2026-10-17T00:46:08Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2476",
+      "tickets": [
+        "UPSW-11685"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/usystest",
+      "number": 782,
+      "title": "fix(qos): Synaccess PDU dialect and TB15 Spine1 outlet for T2-spine-poweroff",
+      "merged_at": "2026-10-15T17:26:52Z",
+      "url": "https://github.com/upscale-ai-network/usystest/pull/782",
+      "tickets": []
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2198,
+      "title": "[NBI][W3] CoPP group/trap via Translib write engine (UPSW-9092)",
+      "merged_at": "2026-09-28T19:46:39Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2198",
+      "tickets": [
+        "UPSW-9092"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2182,
+      "title": "[UPSW-11269] Reject queue WRED binds to missing or incomplete profiles",
+      "merged_at": "2026-09-26T19:40:50Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2182",
+      "tickets": [
+        "UPSW-11269"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2194,
+      "title": "[UPSW-11300] fix(qos): read queue user watermarks from USER_WATERMARKS",
+      "merged_at": "2026-09-26T19:15:31Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2194",
+      "tickets": [
+        "UPSW-11300"
+      ]
+    },
+    {
+      "repo": "upscale-ai-network/ucli",
+      "number": 2147,
+      "title": "[UPSW-11149][UPSW-11214] feat(ucli): queue counters commas and rates",
+      "merged_at": "2026-09-22T20:46:59Z",
+      "url": "https://github.com/upscale-ai-network/ucli/pull/2147",
+      "tickets": [
+        "UPSW-11149",
+        "UPSW-11214"
+      ]
+    }
+  ]
+}
