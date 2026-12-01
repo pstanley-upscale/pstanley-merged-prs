@@ -1,9 +1,7 @@
 # Private PR links (Upscale colleagues)
 
 Full titles and clickable links into private Upscale repos. Requires an
-Upscale GitHub account.
-
-Public (generalized) journal: [JOURNAL.md](./JOURNAL.md).
+Upscale GitHub account. Public overview: [README.md](./README.md).
 
 Total: **58** links
 
