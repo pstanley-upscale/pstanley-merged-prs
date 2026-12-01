@@ -1,50 +1,73 @@
-# pstanley-upscale — merged PR profile
+# Engineering journal — Philly Stanley (`pstanley-upscale`)
 
-Catalog of GitHub pull requests authored by [`pstanley-upscale`](https://github.com/pstanley-upscale) that have **merged**.
+A public log of software I shipped while building **network OS / switch CLI**
+software at Upscale (SONiC-based SkyOS, Spectrum-class hardware).
+
+Most of the underlying GitHub repos are private. This site is meant to stand
+alone: titles and themes describe the work even when PR links are not
+clickable without Upscale access.
 
 | | |
 |---|---|
-| Author | [@pstanley-upscale](https://github.com/pstanley-upscale) |
-| Merged PRs | **58** |
-| Generated | 2026-12-01 UTC |
-| Source | GitHub Search API (`author:pstanley-upscale is:pr is:merged`) |
+| GitHub | [@pstanley-upscale](https://github.com/pstanley-upscale) |
+| Merged PRs (authored) | **58** |
+| Window covered | **2026-09 → 2026-12** (and growing) |
+| Primary stack | Rust (`uclid` handlers), Python CLI scripts, SONiC / Redis CONFIG+STATE DB, YANG/CVL, KLISH command tree, lab verification on Vega/Spectrum-4 |
 
-## By repository
+## What I work on
 
-| Repository | Merged PRs |
-|---|---:|
-| `upscale-ai-network/ucli` | 40 |
-| `upscale-ai-network/SkyOS` | 6 |
-| `upscale-ai-network/usystest` | 5 |
-| `upscale-ai-network/sonic-mgmt-common` | 3 |
-| `upscale-ai-network/sonic-swss` | 2 |
-| `upscale-ai-network/caspian-sonic-mgmt` | 1 |
-| `upscale-ai-network/mellanox-load-balancing` | 1 |
+I ship operator-facing CLI and the plumbing underneath it: correctness of
+config writes, truthful `show` output, QoS / RoCE / adaptive-routing behavior
+on real ASICs, and the validation path (Translib / CVL / gNMI) so bad config
+fails closed instead of silently lying.
 
-## Recent merges
+Typical loop: reproduce on a DUT → fix Rust and/or Python → unit + gate tests →
+hotpatch / lab proof → merge.
 
-- [upscale-ai-network/ucli#3336](https://github.com/upscale-ai-network/ucli/pull/3336) — [UPSW-16225] fix(roce): route override target writes through Translib
-- [upscale-ai-network/usystest#1406](https://github.com/upscale-ai-network/usystest/pull/1406) — [UPSW-16392] tests/qos: ECN Phase 2 assert no drops via WredDrp
-- [upscale-ai-network/ucli#3334](https://github.com/upscale-ai-network/ucli/pull/3334) — [UPSW-16284] qos clear/load messages use industry port aliases
-- [upscale-ai-network/ucli#3335](https://github.com/upscale-ai-network/ucli/pull/3335) — [UPSW-16276] clear queue watermark (all ports) actually clears
-- [upscale-ai-network/ucli#3332](https://github.com/upscale-ai-network/ucli/pull/3332) — [UPSW-16394] Include max cable length in help string
-- [upscale-ai-network/ucli#3287](https://github.com/upscale-ai-network/ucli/pull/3287) — [UPSW-15681] fix(roce): persist template pfc disable as YANG-modeled empty pfc_enable
-- [upscale-ai-network/SkyOS#3312](https://github.com/upscale-ai-network/SkyOS/pull/3312) — [UPSW-14231] docker-syncd-mlnx: per-port SDK buffer dump scripts
-- [upscale-ai-network/ucli#3289](https://github.com/upscale-ai-network/ucli/pull/3289) — [UPSW-16208] fix(scheduler): stop inventing cir=pir on pir-only writes
-- [upscale-ai-network/ucli#3132](https://github.com/upscale-ai-network/ucli/pull/3132) — [UPSW-14231] show hardware sdk buffer pools|statistics: require port <iface>
-- [upscale-ai-network/SkyOS#3342](https://github.com/upscale-ai-network/SkyOS/pull/3342) — [UPSW-15293] Install the show asic buffer digest host helper
+## Themes (by PR title clustering)
 
-## Full list
+| Theme | Approx. share of merges | Examples of problems solved |
+|---|---:|---|
+| QoS, buffers, WRED/ECN, watermarks | high | Wrong clear/load messaging, watermark clears that no-op’d, buffer/headroom display aligned with orchagent |
+| CLI / industry UX | high | Port aliases in operator messages, help text, show/config parity |
+| Interfaces / ports | medium | Breakout, FEC/MTU-adjacent CLI, interface-facing QoS |
+| Write path / YANG / Translib | medium | Route RoCE override targets through validated writes instead of raw Redis |
+| Adaptive routing (ARS/ARN) / ECMP | medium | Load-balance / ARS CLI and show consistency with feature gates |
+| RoCE | medium | Template/PFC persistence, override bookkeeping vs modeled tables |
+| Platform / system / tests | ongoing | Forwarding-mode show vs STATE_DB contract, system tests, image tooling |
 
-See [MERGED_PRS.md](./MERGED_PRS.md) (grouped by repo) or machine-readable:
+Exact per-PR listing: [JOURNAL.md](./JOURNAL.md) (chronological) and
+[MERGED_PRS.md](./MERGED_PRS.md) (by repository).
+Upscale colleagues: [PRIVATE_LINKS.md](./PRIVATE_LINKS.md) has the real PR URLs.
+
+## Repositories touched
+
+| Repository | Role in the stack | Merged PRs |
+|---|---|---:|
+| `ucli` | Industry CLI (KLISH + Rust `uclid` + Python scripts) | 40 |
+| `SkyOS` | Build / packaging / platform integration | 6 |
+| `usystest` | System / QoS lab tests | 5 |
+| `sonic-mgmt-common` | Management / YANG-adjacent shared code | 3 |
+| `sonic-swss` | Orchagent / switch state service | 2 |
+| Other (mgmt, load-balancing) | Supporting | 2 |
+
+## How to read this as an outsider
+
+1. Skim **Themes** above for the problem domains.
+2. Open [JOURNAL.md](./JOURNAL.md) and read recent months top-down — each line
+   is a shipped change described in plain language from the PR title.
+3. Employers/outsiders: stay on the journal — titles carry the story.
+   Upscale colleagues who want the actual PRs: [PRIVATE_LINKS.md](./PRIVATE_LINKS.md).
+
+## Data & refresh
+
+Machine-readable export of the same set:
 
 - [data/merged_prs.json](./data/merged_prs.json)
 - [data/merged_prs.csv](./data/merged_prs.csv)
 
-## Refresh
-
 ```bash
-./scripts/refresh.sh
+./scripts/refresh.sh   # re-query GitHub; rebuild lists (keeps this README)
 ```
 
-Requires `gh` authenticated as a user that can search these repos.
+Source query: `author:pstanley-upscale is:pr is:merged`.

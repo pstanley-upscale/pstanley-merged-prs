@@ -30,14 +30,66 @@ with (root / "data" / "merged_prs.csv").open("w", newline="") as f:
     w.writeheader()
     for r in rows:
         w.writerow({**{k: r[k] for k in ["merged_at", "repo", "number", "title", "url"]}, "tickets": ",".join(r["tickets"])})
-by = defaultdict(list)
+
+def human(title: str) -> str:
+    t = re.sub(r"^\[UPSW-\d+[^\]]*\]\s*", "", title)
+    t = re.sub(r"^(fix|feat|chore|test|docs|refactor)(\([^)]*\))?:\s*", "", t, flags=re.I)
+    t = re.sub(r"^UPSW-\d+:\s*", "", t)
+    return t.strip()
+
+by_month = defaultdict(list)
+by_repo = defaultdict(list)
 for r in rows:
-    by[r["repo"]].append(r)
-lines = ["# Merged pull requests", "", "Author: [`pstanley-upscale`](https://github.com/pstanley-upscale)", f"Total: **{len(rows)}** merged PRs", ""]
-for repo in sorted(by, key=lambda k: (-len(by[k]), k)):
-    lines += [f"## {repo} ({len(by[repo])})", ""]
-    for r in by[repo]:
-        lines.append(f"- {(r['merged_at'] or '')[:10]} — [#{r['number']}]({r['url']}) {r['title']}")
-    lines.append("")
-(root / "MERGED_PRS.md").write_text("\n".join(lines) + "\n")
+    by_month[(r["merged_at"] or "")[:7]].append(r)
+    by_repo[r["repo"]].append(r)
+
+j = [
+    "# Contribution journal", "",
+    "Chronological log of **merged** pull requests I authored.",
+    "Entries stand alone for readers without Upscale GitHub access.",
+    "",
+    "Colleagues with Upscale access: full PR URLs are in [PRIVATE_LINKS.md](./PRIVATE_LINKS.md).",
+    "",
+    "Format: `YYYY-MM-DD` · `repo` · what shipped", "",
+]
+for month in sorted(by_month.keys(), reverse=True):
+    items = by_month[month]
+    j += [f"## {month} ({len(items)} merges)", ""]
+    for r in items:
+        j.append(f"- **{(r['merged_at'] or '')[:10]}** · `{r['repo'].split('/')[-1]}` · {human(r['title'])}")
+    j.append("")
+(root / "JOURNAL.md").write_text("\n".join(j) + "\n")
+
+m = [
+    "# Merged pull requests (by repository)", "",
+    "Same set as [JOURNAL.md](./JOURNAL.md), grouped by repo. Titles only —",
+    "no private links here.", "",
+    f"Author: pstanley-upscale · Total: **{len(rows)}** merged PRs", "",
+    "Colleagues: clickable Upscale PR URLs in [PRIVATE_LINKS.md](./PRIVATE_LINKS.md).", "",
+]
+for repo in sorted(by_repo, key=lambda k: (-len(by_repo[k]), k)):
+    items = by_repo[repo]
+    m += [f"## {repo} ({len(items)})", ""]
+    for r in items:
+        m.append(f"- {(r['merged_at'] or '')[:10]} — #{r['number']} {human(r['title'])}")
+    m.append("")
+(root / "MERGED_PRS.md").write_text("\n".join(m) + "\n")
+
+p = [
+    "# Private PR links (Upscale colleagues)", "",
+    "Clickable links into private `upscale-ai-network/*` PRs. Requires an Upscale",
+    "GitHub account; otherwise these URLs 404.",
+    "",
+    "For a public-facing narrative without links, use [JOURNAL.md](./JOURNAL.md).",
+    "",
+    f"Total: **{len(rows)}** links", "",
+]
+for month in sorted(by_month.keys(), reverse=True):
+    p += [f"## {month}", ""]
+    for r in by_month[month]:
+        day = (r["merged_at"] or "")[:10]
+        short = r["repo"].split("/")[-1]
+        p.append(f"- {day} · `{short}#{r['number']}` · [{human(r['title'])}]({r['url']})")
+    p.append("")
+(root / "PRIVATE_LINKS.md").write_text("\n".join(p) + "\n")
 print(f"Refreshed {len(rows)} merged PRs")
