@@ -49,14 +49,6 @@ Upscale colleagues: [PRIVATE_LINKS.md](./PRIVATE_LINKS.md) has the real PR URLs.
 | `sonic-swss` | Orchagent / switch state service | 2 |
 | Other (mgmt, load-balancing) | Supporting | 2 |
 
-## How to read this as an outsider
-
-1. Skim **Themes** above for the problem domains.
-2. Open [JOURNAL.md](./JOURNAL.md) and read recent months top-down — each line
-   is a shipped change described in plain language from the PR title.
-3. Employers/outsiders: stay on the journal — titles carry the story.
-   Upscale colleagues who want the actual PRs: [PRIVATE_LINKS.md](./PRIVATE_LINKS.md).
-
 ## Data & refresh
 
 Machine-readable export of the same set:
