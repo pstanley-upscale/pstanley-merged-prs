@@ -44,5 +44,4 @@ Typical loop: reproduce on hardware → fix → automated tests → lab check �
 | Switch state services | 2 |
 | Other supporting | 2 |
 
-Work log (outcome blurbs): [JOURNAL.md](./JOURNAL.md).
 Upscale colleagues: [PRIVATE_LINKS.md](./PRIVATE_LINKS.md) has the real PR URLs.
