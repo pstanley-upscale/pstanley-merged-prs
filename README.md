@@ -6,7 +6,7 @@ and related networking software at Upscale. Most underlying repos are private.
 | | |
 |---|---|
 | GitHub | [@pstanley-upscale](https://github.com/pstanley-upscale) |
-| Merged PRs (authored) | **58** |
+| Merged PRs (authored) | **59** |
 | Window covered | **2026-09 → 2026-12** (and growing) |
 | Focus | Network OS CLI, config correctness, QoS / RoCE-adjacent features, lab-proven fixes |
 
@@ -37,7 +37,7 @@ Typical loop: reproduce on hardware → fix → automated tests → lab check �
 
 | Area | Merged PRs |
 |---|---:|
-| Switch CLI | 40 |
+| Switch CLI | 41 |
 | Network OS / platform | 6 |
 | System tests | 5 |
 | Mgmt / models | 3 |

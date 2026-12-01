@@ -3,10 +3,11 @@
 Full titles and clickable links into private Upscale repos. Requires an
 Upscale GitHub account. Public overview: [README.md](./README.md).
 
-Total: **58** links
+Total: **59** links
 
 ## 2026-12
 
+- 2026-12-01 · `ucli#3351` · [align show forwarding-mode with orchagent STATE_DB](https://github.com/upscale-ai-network/ucli/pull/3351)
 - 2026-12-01 · `ucli#3336` · [route override target writes through Translib](https://github.com/upscale-ai-network/ucli/pull/3336)
 - 2026-12-01 · `usystest#1406` · [tests/qos: ECN Phase 2 assert no drops via WredDrp](https://github.com/upscale-ai-network/usystest/pull/1406)
 
